@@ -1,0 +1,85 @@
+.bosh2-container {
+  max-width: 1230px;
+  margin: 0 auto;
+  padding: 50px 15px;
+}
+
+.bosh2-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Oddiy cardlar (1 va 3-qator) - 3 ta card sig'ishi uchun */
+.bosh2-card {
+  width: calc(33.333% - 20px);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* 🌟 2-qatordagi 2 ta KATTA card */
+.bosh2-card.wide-card {
+  width: calc(50% - 15px);
+}
+
+.bosh2-img-box {
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.bosh2-img-box img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+/* ✨ HOVER: Rasm kattalashishi */
+.bosh2-card:hover .bosh2-img-box img {
+  transform: scale(1.05);
+}
+
+/* ✨ HOVER: Card ko'tarilishi (Shadow) */
+.bosh2-card:hover {
+  transform: translateY(-5px);
+}
+
+.bosh2-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #fff;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.bosh2-title {
+  font-size: 20px;
+  color: #1E212C;
+  margin: 10px 0;
+}
+
+.bosh2-btn {
+  font-weight: 700;
+  color: #1E212C;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ✨ HOVER: Link qizil bo'lishi */
+.bosh2-card:hover .bosh2-btn, 
+.bosh2-card:hover .arrow {
+  color: #FF3F3A;
+}
+
+.arrow {
+  transition: transform 0.3s;
+}
+
+.bosh2-card:hover .arrow {
+  transform: translateX(5px);
+}

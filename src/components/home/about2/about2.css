@@ -1,0 +1,49 @@
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px; /* Rasm va matn orasidagi masofa */
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-list {
+  margin: 24px 0 40px 0;
+  list-style: none;
+}
+
+.about-list li {
+  position: relative;
+  padding-left: 32px;
+  margin-bottom: 12px;
+  color: #424551;
+  line-height: 1.6;
+}
+
+/* Figma'dagi qizil checkmark belgisi uchun */
+.about-list li::before {
+  content: '✔';
+  position: absolute;
+  left: 0;
+  color: #FF3F3A;
+  font-weight: bold;
+}
+
+/* Mobil variant uchun */
+@media (max-width: 992px) {
+  .about-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+}

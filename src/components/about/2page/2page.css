@@ -1,0 +1,90 @@
+.about-stats-section {
+    padding: 100px 0;
+    background-color: #fff;
+}
+
+.about-stats-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+/* Video qismi stili */
+.stats-video-block {
+    position: relative;
+    flex: 1;
+}
+
+.video-wrapper {
+    position: relative;
+    cursor: pointer;
+}
+
+.watch-text {
+    position: absolute;
+    top: -40px;
+    left: 50px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #1E212C;
+}
+
+.play-button {
+    position: absolute;
+    top: -55px;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    background-color: #FF3F3A; /* Qizil play tugmasi */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    z-index: 2;
+}
+
+.stats-main-img {
+    width: 100%;
+    border-radius: 4px;
+    display: block;
+}
+
+/* Statistika raqamlari stili */
+.stats-numbers-block {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 250px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.stat-num {
+    font-weight: 900;
+    font-size: 48px;
+    color: #FF3F3A; /* Raqamlar qizil rangda */
+    margin: 0;
+}
+
+.stat-desc {
+    font-size: 18px;
+    color: #1E212C;
+    margin: 0;
+}
+
+/* Dekoratsiya */
+.dots-decor {
+    position: absolute;
+    bottom: -30px;
+    left: -40px;
+    width: 60px;
+    height: 60px;
+    /* IMG: Sariq nuqtali dekoratsiya rasmini bu yerga background qilib qo'yishing mumkin */
+    opacity: 0.5;
+}

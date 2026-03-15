@@ -1,0 +1,101 @@
+/* 1. HEADER: Sarlavha va tugmani ikki chetga surish */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 60px;
+}
+
+/* 2. GRID: Kurslarni 2 ta ustunli qilish (Figma standarti) */
+.course-home__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 ta teng ustun */
+  gap: 30px; /* Kartalar orasidagi masofa */
+}
+
+/* 3. CARD: Rasm va matnni yonma-yon qilish */
+.course-card {
+  display: flex; /* Rasm va Body yonma-yon turadi */
+  background: #ffffff;
+  border: 1px solid #E5E8ED;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.course-card:hover {
+  box-shadow: 0 80px 80px -20px rgba(154, 156, 165, 0.1);
+  transform: translateY(-4px);
+}
+
+/* 4. IMAGE: Rasm o'lchamini qat'iy belgilash */
+.card-img {
+  width: 214px; /* Figma bo'yicha rasm kengligi */
+  flex-shrink: 0;
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 5. BODY: Matnlar qismi */
+.card-body {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-tag {
+  padding: 4px 8px;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  display: inline-block;
+  margin-bottom: 15px;
+  width: fit-content;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1E212C;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* 6. FOOTER: Narx va muallif */
+.card-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price {
+  color: #FF3F3A;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.author {
+  color: #787A80;
+  font-size: 16px;
+}
+
+/* 7. RESPONSIVE: Telefonlar uchun 1 ta ustun */
+@media (max-width: 992px) {
+  .course-home__grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .course-card {
+    flex-direction: column; /* Rasm tepada, matn pastda */
+  }
+  
+  .card-img {
+    width: 100%;
+    height: 200px;
+  }
+}

@@ -1,0 +1,137 @@
+/* 🌚 Orqa fonni shaffof va xira qilish */
+.signin-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(30, 33, 44, 0.75); /* Shaffof qora fon */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* Hamma narsadan ustun turishi uchun */
+  backdrop-filter: blur(2px); /* Orqa fonni biroz xiralashtirish */
+}
+
+/* ⚪️ Oq oyna (Modal) */
+.signin-modal {
+  background: #fff;
+  width: 100%;
+  max-width: 486px;
+  border-radius: 4px;
+  position: relative;
+  padding: 48px;
+  box-shadow: 0px 80px 80px -20px rgba(154, 156, 165, 0.08);
+}
+
+.close-btn {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #424551;
+}
+
+.signin-title {
+  font-weight: 900;
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.signin-subtitle {
+  font-size: 14px;
+  text-align: center;
+  color: #787A80;
+  margin-bottom: 32px;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 16px;
+  color: #424551;
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #D7DADD;
+  border-radius: 4px;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+.signin-submit-btn {
+  width: 100%;
+  background: linear-gradient(55.95deg, #FF3F3A 0%, #F75E05 100%);
+  color: #fff;
+  border: none;
+  padding: 16px;
+  border-radius: 4px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.social-signin {
+  margin-top: 40px;
+  text-align: center;
+  border-top: 1px solid #E5E8ED;
+  padding-top: 24px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 16px;
+}
+.switch-modal-btn {
+  background: none;
+  border: none;
+  color: #FF3F3A; /* Figma qizil rangi */
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+  margin-left: 5px;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.password-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-toggle-icon {
+  position: absolute;
+  right: 15px;
+  color: #787A80;
+  cursor: pointer;
+}
+
+.signin-submit-btn {
+  width: 100%;
+  height: 52px;
+  background: linear-gradient(55.95deg, #FF3F3A 0%, #F75E05 100%);
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}

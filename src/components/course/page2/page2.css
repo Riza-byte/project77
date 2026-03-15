@@ -1,0 +1,114 @@
+.testimonials-section {
+    padding: 100px 0;
+    background-color: #F4F5F7; /* Fon och kulrang */
+    text-align: center;
+}
+
+.testimonials-header {
+    margin-bottom: 60px;
+}
+
+.test-subtitle {
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #1E212C;
+}
+
+.test-title {
+    font-size: 46px;
+    font-weight: 900;
+    color: #1E212C;
+    margin-top: 10px;
+}
+
+/* Tugmalar va karta joylashuvi */
+.carousel-container {
+    display: flex;
+    align-items: center; /* Vertical markazlash */
+    justify-content: center; /* Horizontal markazlash */
+    gap: 40px; /* Tugmalar va karta orasidagi masofa */
+    position: relative;
+}
+
+.testimonial-card {
+    background: #fff;
+    padding: 64px 105px;
+    border-radius: 4px;
+    max-width: 810px;
+    text-align: left;
+    box-shadow: 0px 80px 80px -20px rgba(154, 156, 165, 0.08); /* Figma soya */
+    position: relative;
+}
+
+.quote-mark {
+    color: #FF3F3A;
+    font-size: 40px;
+    position: absolute;
+    top: 40px;
+    left: 40px;
+}
+
+.quote-text {
+    font-size: 20px;
+    line-height: 1.5;
+    color: #424551;
+    margin-bottom: 24px;
+}
+
+.student-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* 🔘 Tugmalar: Bir xil oq, faqat hoverda olovrang */
+.nav-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    background-color: transparent; /* Odatiy holatda bir xil */
+    cursor: pointer;
+    font-size: 24px;
+    color: #424551;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    flex-shrink: 0; /* Tugmalar qisqarib ketmasligi uchun */
+}
+
+/* Faqat kursor borganda olovrang bo'ladi */
+.nav-btn:hover {
+    background-color: #FF3F3A; 
+    color: #fff;
+}
+
+/* Dots */
+.carousel-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 40px;
+}
+
+.dot {
+    width: 30px;
+    height: 3px;
+    background-color: #B3B7BC;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: #424551;
+    width: 40px;
+}

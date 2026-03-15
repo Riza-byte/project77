@@ -1,0 +1,68 @@
+.subscribe-section {
+  background-color: #FEDBD4; /* Figma-dagi o'sha yumshoq pushti fon */
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.subscribe-container {
+  position: relative;
+  z-index: 2;
+}
+
+.subscribe-title {
+  font-size: 32px;
+  font-weight: 900;
+  color: #1E212C;
+  margin: 8px 0 32px 0;
+  max-width: 810px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.subscribe-input {
+  flex: 1;
+  padding: 13px 16px;
+  border: 1px solid #D7DADD;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: none;
+}
+
+.subscribe-btn {
+  padding: 0 40px;
+  white-space: nowrap;
+}
+
+/* Bezak rasmlari uchun */
+.subscribe-illustration {
+  position: absolute;
+  bottom: 0;
+}
+
+.subscribe-illustration.left { left: 0; }
+.subscribe-illustration.right { right: 0; }
+
+.subscribe-illustration img {
+  display: block;
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .subscribe-form {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .subscribe-illustration {
+    display: none; /* Mobilda rasmlarni yashiramiz */
+  }
+}

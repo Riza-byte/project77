@@ -1,0 +1,84 @@
+.testimonials-wrapper {
+  position: relative;
+  max-width: 1020px;
+  margin: 60px auto 0;
+}
+
+.testimonial-card {
+  background: #FFFFFF;
+  padding: 64px 100px;
+  border-radius: 4px;
+  box-shadow: 0 80px 80px -20px rgba(154, 156, 165, 0.08); /* Soya Figma dizaynidagidek */
+}
+
+/* Figma pagination (chiziqchalar) */
+.swiper-pagination {
+  position: relative !important;
+  margin-top: 40px !important;
+}
+
+.swiper-pagination-bullet {
+  width: 30px !important;
+  height: 3px !important;
+  border-radius: 2px !important;
+  background: #B3B7BC !important;
+  opacity: 1 !important;
+  transition: 0.3s;
+}
+
+.swiper-pagination-bullet-active {
+  background: #424551 !important;
+}
+
+/* Navigatsiya tugmalari — YANGILANDI ✨ */
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #424551; /* Standart rang */
+  transition: all 0.3s ease-in-out; /* Silliq effekt uchun */
+}
+
+.slider-prev { left: -80px; }
+.slider-next { right: -80px; }
+
+/* HOVER EFEKTLARI — QO'SHILDI 🔥 */
+.slider-arrow:hover {
+  background-color: #FF3F3A; /* Figma qizil rangi */
+  color: #FFFFFF; /* Arrow rangi oq bo'ladi */
+  transform: translateY(-50%) scale(1.1); /* Biroz kattalashish */
+  box-shadow: 0 12px 20px rgba(255, 63, 58, 0.2); /* Yengil soya */
+}
+
+/* Faol tugma (Next tugmasi uchun) */
+.slider-next.active {
+  background-color: #FF3F3A;
+  color: white;
+}
+
+/* Tirnoq belgisi */
+.quote-icon {
+  color: #FF3F3A;
+  font-size: 40px;
+  margin-bottom: 24px;
+  opacity: 0.6;
+}
+
+/* Matnlar uchun qo'shimcha (ixtiyoriy, chiroyli chiqishi uchun) */
+.testimonial-text {
+  font-size: 20px;
+  line-height: 1.5;
+  color: #424551;
+  margin-bottom: 24px;
+}

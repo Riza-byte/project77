@@ -1,0 +1,104 @@
+/* Header va Tugmalar */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+}
+
+.team-slider-btns {
+  display: flex;
+  gap: 12px;
+}
+
+.arrow-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.arrow-btn.active {
+  background-color: #FF3F3A; /* Figma qizil tugmasi */
+  color: white;
+}
+
+/* Grid stili */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Rasm va Hover effekti */
+.team-img-container {
+  position: relative;
+  background-color: #FFCF2D; /* Sariq fon */
+  border-radius: 4px;
+  overflow: hidden; /* Overlay chiqib ketmasligi uchun */
+  margin-bottom: 16px;
+}
+
+.member-img {
+  width: 100%;
+  display: block;
+}
+
+/* Hover overlay: Pastdan yuqoriga chiqadi */
+.team-hover-overlay {
+  position: absolute;
+  bottom: -60px; /* Boshida pastda yashirin turadi */
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: linear-gradient(180deg, rgba(30, 33, 44, 0) 0%, rgba(30, 33, 44, 0.8) 100%);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 20px;
+  transition: bottom 0.4s ease-in-out; /* Silliq chiqish */
+}
+
+.team-card:hover .team-hover-overlay {
+  bottom: 0; /* Hoverda joyiga chiqadi */
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.social-link {
+  color: white;
+  text-decoration: none;
+  opacity: 0.6;
+  transition: 0.3s;
+}
+
+.social-link:hover {
+  opacity: 1;
+}
+
+/* Matnlar stili */
+.team-info {
+  text-align: center;
+}
+
+.member-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #424551;
+  margin-bottom: 4px;
+}
+
+.member-position {
+  font-size: 16px;
+  color: #787A80;
+}

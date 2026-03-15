@@ -1,0 +1,114 @@
+.events-list-section {
+    padding: 20px 0 80px;
+    background-color: #fff;
+}
+
+.events-items-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px; /* Kartalar orasidagi masofa */
+}
+
+.event-card {
+    display: flex;
+    align-items: center;
+    background: #FFFFFF;
+    border: 1px solid #E5E8ED;
+    border-radius: 4px;
+    padding: 32px 40px;
+    transition: all 0.3s ease;
+}
+
+/* Figma: Aktiv kartadagi soya */
+.active-shadow {
+    box-shadow: 0px 80px 80px -20px rgba(154, 156, 165, 0.08), 
+                0px 30px 24px -10px rgba(154, 156, 165, 0.05), 
+                0px 12px 10px -6px rgba(154, 156, 165, 0.04), 
+                0px 4px 4px -4px rgba(30, 33, 44, 0.03);
+}
+
+.event-date {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 200px;
+}
+
+.day {
+    font-weight: 900;
+    font-size: 28px;
+    color: #FF3F3A; /* Qizil rangli sana */
+}
+
+.month {
+    display: block;
+    font-weight: 700;
+    font-size: 16px;
+    color: #1E212C;
+}
+
+.time {
+    font-size: 14px;
+    color: #787A80;
+}
+
+.event-info {
+    flex-grow: 1;
+    padding: 0 40px;
+}
+
+.event-title {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #1E212C;
+    margin-bottom: 4px;
+}
+
+.event-type {
+    font-size: 14px;
+    color: #787A80;
+}
+
+/* Tugmalar stili */
+.view-more-btn {
+    padding: 10px 32px;
+    border: 1px solid #FF3F3A;
+    border-radius: 4px;
+    background: transparent;
+    color: #FF3F3A;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.view-more-btn:hover, .btn-active {
+    background: #FF3F3A;
+    color: #fff;
+}
+
+/* Pagination */
+.events-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 60px;
+}
+
+.page-num {
+    font-weight: 700;
+    font-size: 16px;
+    color: #424551;
+    cursor: pointer;
+}
+
+.page-num.active {
+    color: #FF3F3A;
+}
+
+.page-arrow {
+    cursor: pointer;
+    font-size: 18px;
+}

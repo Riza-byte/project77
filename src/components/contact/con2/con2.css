@@ -1,0 +1,133 @@
+.con2-section {
+  padding: 80px 0;
+  background-color: #fff;
+}
+
+.con2-container {
+  max-width: 1230px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  gap: 100px; /* Rasm va forma orasi */
+}
+
+.con2-image {
+  flex: 1;
+}
+
+.con2-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.con2-content {
+  flex: 1.2;
+}
+
+.con2-subtitle {
+  font-weight: 700;
+  font-size: 16px;
+  color: #1E212C;
+}
+
+.con2-title {
+  font-weight: 900;
+  font-size: 46px;
+  color: #1E212C;
+  margin: 8px 0 40px 0;
+}
+
+.con2-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-row {
+  display: flex;
+  gap: 30px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 16px;
+  color: #424551;
+}
+
+.form-group input, 
+.form-group textarea {
+  padding: 13px 16px;
+  border: 1px solid #D7DADD;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+  border-color: #FF3F3A;
+}
+
+.form-footer {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* 🔘 Tugma stili */
+.con2-submit-btn {
+  width: fit-content;
+  background: linear-gradient(55.95deg, #FF3F3A 0%, #F75E05 100%);
+  color: #fff;
+  border: none;
+  padding: 16px 40px;
+  font-weight: 700;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.con2-submit-btn:hover {
+  opacity: 0.9;
+}
+
+/* ☑️ Checkbox stili */
+.con2-checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #424551;
+  cursor: pointer;
+}
+
+.con2-checkbox-container input {
+  width: 16px;
+  height: 16px;
+  accent-color: #FF3F3A;
+}
+
+/* Planchetlar uchun */
+@media (max-width: 992px) {
+  .con2-container {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .con2-submit-btn {
+    margin: 0 auto;
+  }
+}

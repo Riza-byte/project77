@@ -1,0 +1,167 @@
+/* Modal orqa foni */
+.signin-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(30, 33, 44, 0.75); /* Figma dizayni bo'yicha shaffof to'q fon */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+/* Asosiy oq oyna - ixcham va chiroyli */
+.signin-modal {
+  background: #fff;
+  width: 100%;
+  max-width: 486px; /* Kengligi chegaralangan */
+  border-radius: 4px;
+  padding: 48px;
+  position: relative;
+  box-shadow: 0px 60px 80px -20px rgba(30, 33, 44, 0.16);
+  /* Balandligi kontentga qarab o'zi o'sadi, bu eng to'g'ri yo'l */
+}
+
+/* Yopish tugmasi (X) */
+.close-btn {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #424551;
+  cursor: pointer;
+  line-height: 1;
+}
+
+/* Sarlavhalar */
+.signin-title {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 24px;
+  color: #1e212c;
+}
+
+.signin-subtitle {
+  font-size: 14px;
+  text-align: center;
+  color: #787a80;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+/* Form elementlari */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #424551;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d7dadd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ff3f3a; /* Createx brend rangi */
+}
+
+/* Parol ko'rsatish ko'zi uchun */
+.password-input {
+  position: relative;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #9a9ca5;
+}
+
+/* Option qismlari (Remember me) */
+.form-options {
+  margin-bottom: 24px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #424551;
+  cursor: pointer;
+}
+
+/* Sign Up tugmasi */
+.signin-submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #ff3f3a; /* Yorqin qizil tugma */
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 24px;
+}
+
+/* Pastki link */
+.signup-link {
+  text-align: center;
+  font-size: 14px;
+  color: #424551;
+}
+
+.signup-link a {
+  color: #ff3f3a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Ijtimoiy tarmoqlar qismi */
+.social-signin {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e8ed;
+  text-align: center;
+}
+
+.social-label {
+  font-size: 14px;
+  color: #b3b7bc;
+  margin-bottom: 16px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons a {
+  color: #787a80;
+  font-size: 18px;
+  transition: color 0.2s;
+}
+
+.social-icons a:hover {
+  color: #ff3f3a;
+}

@@ -1,0 +1,95 @@
+.certificate-section {
+    padding: 120px 0;
+    background-color: #fff;
+}
+
+.cert-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px; /* Matn va rasm orasidagi masofa */
+}
+
+/* Chap tomon: Matnlar qismi */
+.cert-content {
+    max-width: 400px;
+}
+
+.cert-subtitle {
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #1E212C;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.cert-title {
+    font-weight: 900;
+    font-size: 46px;
+    color: #1E212C;
+    line-height: 1.3;
+    margin-bottom: 32px;
+}
+
+.cert-desc {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #424551;
+    margin-bottom: 40px;
+}
+
+/* Hamkorlar logotiplari */
+.partners-logos {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.partners-logos img {
+    max-height: 40px;
+    width: auto;
+    filter: grayscale(100%); /* Figmadagidek kulrang qilish uchun */
+    opacity: 0.6;
+    transition: 0.3s;
+}
+
+.partners-logos img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+/* O'ng tomon: Sertifikat rasmi */
+.cert-image-box {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.cert-img {
+    max-width: 100%;
+    height: auto;
+    /* Figmadagi soya (Shadow) */
+    box-shadow: 0px 80px 80px -20px rgba(154, 156, 165, 0.16), 
+                0px 30px 24px -10px rgba(154, 156, 165, 0.1), 
+                0px 12px 10px -6px rgba(154, 156, 165, 0.08), 
+                0px 4px 4px -4px rgba(30, 33, 44, 0.05);
+    border-radius: 4px;
+}
+
+/* Responsive (Mobil qurilmalar uchun) */
+@media (max-width: 992px) {
+    .cert-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 50px;
+    }
+    
+    .partners-logos {
+        justify-content: center;
+    }
+
+    .cert-image-box {
+        justify-content: center;
+    }
+}

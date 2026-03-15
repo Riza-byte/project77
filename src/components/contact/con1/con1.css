@@ -1,0 +1,97 @@
+.con1-section {
+  padding: 80px 0;
+  background-color: #fff;
+}
+
+.con1-container {
+  max-width: 1230px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px; /* Rasm va matn orasi */
+}
+
+.con1-info {
+  flex: 0 0 40%; /* Chap tomon kengligi */
+}
+
+.con1-subtitle {
+  font-weight: 700;
+  font-size: 16px;
+  color: #1E212C;
+  text-transform: uppercase;
+}
+
+.con1-title {
+  font-weight: 900;
+  font-size: 46px;
+  color: #1E212C;
+  margin: 8px 0 40px 0;
+}
+
+.info-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.info-label {
+  font-weight: 700;
+  font-size: 14px;
+  color: #787A80;
+  margin: 0;
+}
+
+.info-link, .info-text {
+  font-size: 18px;
+  color: #1E212C;
+  text-decoration: none;
+  font-style: normal;
+  display: block;
+  margin-top: 4px;
+}
+
+.con1-socials {
+  margin-top: 48px;
+}
+
+.social-label {
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: #1E212C;
+  margin-bottom: 24px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 32px; /* Ikonkalar orasi */
+}
+
+.social-icons a {
+  color: #424551;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #FF3F3A; /* Hover effekti */
+}
+
+.con1-map {
+  flex: 0 0 55%; /* Xarita kengligi */
+  box-shadow: 0px 80px 80px -20px rgba(154, 156, 165, 0.08), 0px 30px 24px -10px rgba(154, 156, 165, 0.05);
+}
+
+/* Mobile adaptivlik */
+@media (max-width: 992px) {
+  .con1-container {
+    flex-direction: column;
+  }
+  .con1-info, .con1-map {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+}

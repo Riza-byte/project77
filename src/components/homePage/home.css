@@ -1,0 +1,31 @@
+/* 1. HOME WRAPPER */
+.home-content {
+  width: 100%;
+  overflow-x: hidden;
+  background-color: var(--white);
+}
+
+/* 2. SECTION SPACING: Har bir bo'lim orasidagi masofa */
+.section-padding {
+  padding: 120px 0;
+}
+
+/* 3. ALIGNMENT UTILITIES: Agar biror bo'limni markazlash kerak bo'lsa */
+.container-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* 4. BACKGROUND SHADES: Figma bo'yicha ba'zi bo'limlar kulrang fonda */
+.bg-gray {
+  background-color: #F4F5F7;
+}
+
+/* 5. IMAGE RESET: Rasmlar o'z konteyneridan chiqib ketmasligi uchun */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

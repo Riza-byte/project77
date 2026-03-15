@@ -1,0 +1,87 @@
+/* 1. RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. VARIABLES */
+:root {
+  --primary-color: #FF3F3A;
+  --secondary-color: #1E212C;
+  --text-gray: #424551;
+  --light-gray: #787A80;
+  --white: #ffffff;
+  --gradient-orange: linear-gradient(55.95deg, #FF3F3A 0%, #F75E05 100%);
+}
+
+/* 3. BODY */
+body {
+  font-family: 'Lato', sans-serif;
+  color: var(--text-gray);
+  line-height: 1.6;
+  background-color: var(--white);
+}
+
+/* 4. CONTAINER */
+.container {
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* 5. REUSABLE UTILITIES */
+.section-padding {
+  padding: 120px 0;
+}
+
+/* XATO TO'G'IRLANDI: section-padding so'zi olib tashlandi */
+.text-center {
+  text-align: center;
+}
+
+.subtitle {
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--secondary-color);
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 46px;
+  font-weight: 900;
+  color: var(--secondary-color);
+  margin-bottom: 40px;
+}
+
+/* 6. BUTTONS */
+.btn-gradient {
+  background: var(--gradient-orange);
+  color: white;
+  border: none;
+  padding: 16px 40px;
+  border-radius: 4px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+  display: inline-block;
+}
+
+.btn-outline-red {
+  background: transparent;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 16px 40px;
+  border-radius: 4px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+  display: inline-block;
+}
+
+/* 7. OTHER */
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }

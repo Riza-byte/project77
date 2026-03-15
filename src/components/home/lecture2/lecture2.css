@@ -1,0 +1,79 @@
+.lecture-list {
+  margin: 60px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.lecture-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 40px;
+  background: #FFFFFF;
+  border: 1px solid #E5E8ED;
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.lecture-item:hover {
+  box-shadow: 0 80px 80px -20px rgba(154, 156, 165, 0.08);
+  transform: translateY(-4px);
+}
+
+.lecture-date {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.date-day {
+  font-size: 48px;
+  font-weight: 900;
+  color: #FF3F3A;
+  line-height: 1;
+}
+
+.date-month {
+  display: flex;
+  flex-direction: column;
+}
+
+.date-month span:first-child {
+  font-weight: 700;
+  color: #1E212C;
+}
+
+.date-month span:last-child {
+  color: #787A80;
+  font-size: 14px;
+}
+
+.lecture-info {
+  flex: 1;
+  margin: 0 40px;
+}
+
+.lecture-info h4 {
+  font-size: 20px;
+  color: #1E212C;
+  margin-bottom: 4px;
+}
+
+.lecture-info p {
+  color: #787A80;
+}
+
+.lecture-footer {
+  margin-top: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.lecture-footer p {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1E212C;
+}

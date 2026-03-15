@@ -1,0 +1,91 @@
+.footer-section {
+  background-color: #1E212C; /* Figma to'q foni */
+  color: #FFFFFF;
+  padding: 80px 0 0 0;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1.5fr; /* 5 ta ustun */
+  gap: 40px;
+  padding-bottom: 60px;
+}
+
+.footer-logo { margin-bottom: 24px; }
+
+.footer-desc {
+  font-size: 12px;
+  line-height: 1.5;
+  opacity: 0.6;
+  margin-bottom: 38px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 20px;
+  opacity: 0.6;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.footer-col ul { list-style: none; padding: 0; }
+
+.footer-col ul li { margin-bottom: 8px; }
+
+.footer-col ul li a {
+  color: #FFFFFF;
+  text-decoration: none;
+  opacity: 0.6;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover { opacity: 1; }
+
+.footer-input-group {
+  display: flex;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.footer-input-group input {
+  background: transparent;
+  border: none;
+  padding: 12px;
+  color: white;
+  flex: 1;
+  outline: none;
+}
+
+.footer-input-group button {
+  background: transparent;
+  color: white;
+  border: none;
+  padding: 0 15px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background-color: #292C37;
+  padding: 20px 0;
+  font-size: 12px;
+}
+
+.bottom-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  opacity: 0.8;
+}
+
+.go-to-top {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+}

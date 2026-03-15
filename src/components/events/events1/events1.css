@@ -1,0 +1,113 @@
+.events-header-section {
+    padding: 80px 0 40px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.events-title-block {
+    margin-bottom: 60px;
+}
+
+.ev-subtitle {
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #1E212C;
+    letter-spacing: 1px;
+}
+
+.ev-title {
+    font-weight: 900;
+    font-size: 46px;
+    color: #1E212C;
+    margin-top: 8px;
+}
+
+/* Filtrlar paneli */
+.events-filter-bar {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.filter-group label {
+    font-size: 14px;
+    color: #424551;
+    font-weight: 700;
+}
+
+.ev-select, .ev-input-small, .ev-search-input {
+    height: 44px;
+    border: 1px solid #D7DADD;
+    border-radius: 4px;
+    padding: 0 16px;
+    color: #424551;
+    outline: none;
+}
+
+.ev-select {
+    min-width: 160px;
+    cursor: pointer;
+}
+
+.show-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ev-input-small {
+    width: 60px;
+    text-align: center;
+}
+
+/* Qidiruv qismi */
+.search-group {
+    position: relative;
+    flex-grow: 1;
+    max-width: 315px;
+}
+
+.ev-search-input {
+    width: 100%;
+    padding-right: 40px;
+}
+
+.search-icon-btn {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+/* View Switcher */
+.view-switcher {
+    display: flex;
+    gap: 12px;
+}
+
+.view-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #9A9CA5;
+    transition: 0.3s;
+}
+
+.view-btn.list-active {
+    color: #FF3F3A; /* Faol holatdagi rang */
+}

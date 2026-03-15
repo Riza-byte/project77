@@ -1,0 +1,101 @@
+.about-team-section {
+    padding: 100px 0;
+    background-color: #fff;
+}
+
+.about-team-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.about-team-subtitle {
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #1E212C;
+    text-transform: uppercase;
+}
+
+.about-team-title {
+    font-weight: 900;
+    font-size: 46px;
+    color: #1E212C;
+    margin-top: 8px;
+}
+
+/* 4 ta ustunli grid */
+.about-team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.about-member-img-wrapper {
+    position: relative;
+    background-color: #FFCF2D; /* Sariq fon */
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 16px;
+    cursor: pointer;
+}
+
+.about-member-img {
+    width: 100%;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+/* 🔥 HOVER EFFEKTI: Gradiant fon va pastki o'ng burchakdagi logolar */
+.about-social-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: 0;
+    background: linear-gradient(180deg, rgba(30, 33, 44, 0) 0%, rgba(30, 33, 44, 0.8) 100%);
+    display: flex;
+    justify-content: flex-end; /* O'ng burchak */
+    align-items: flex-end;    /* Pastki burchak */
+    padding: 20px;
+    gap: 12px;
+    opacity: 0; /* Odatiy holatda ko'rinmaydi */
+    transition: opacity 0.3s ease;
+}
+
+.about-member-img-wrapper:hover .about-social-overlay {
+    opacity: 1; /* Mishka borganda ko'rinadi */
+}
+
+.about-social-icon {
+    color: #fff;
+    font-size: 18px;
+    transition: color 0.2s;
+    text-decoration: none;
+}
+
+.about-social-icon:hover {
+    color: #FF3F3A; /* Logo hoverda qizil rangga kiradi */
+}
+
+.about-member-info {
+    text-align: center;
+}
+
+.about-member-name {
+    font-weight: 700;
+    font-size: 20px;
+    color: #424551;
+    margin-bottom: 4px;
+}
+
+.about-member-role {
+    font-size: 16px;
+    color: #787A80;
+}
+
+/* Responsive dizayn */
+@media (max-width: 991px) {
+    .about-team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

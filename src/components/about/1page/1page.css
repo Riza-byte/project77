@@ -1,0 +1,102 @@
+.about-intro-section {
+    padding: 120px 0 80px;
+    background-color: #fff;
+}
+
+.about-intro-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.about-content {
+    max-width: 600px;
+}
+
+.about-subtitle {
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #1E212C;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.about-title {
+    font-weight: 900;
+    font-size: 46px;
+    color: #1E212C;
+    margin-bottom: 40px;
+}
+
+.about-description {
+    margin-bottom: 48px;
+}
+
+.desc-bold {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.5;
+    color: #1E212C;
+    margin-bottom: 24px;
+}
+
+.desc-regular {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #424551;
+}
+
+/* Tugmalar */
+.about-actions {
+    display: flex;
+    gap: 24px;
+}
+
+.btn-outline {
+    padding: 13px 40px;
+    border: 1px solid #FF3F3A;
+    border-radius: 4px;
+    background: transparent;
+    color: #FF3F3A;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: #FF3F3A;
+    color: #fff;
+}
+
+.btn-solid {
+    padding: 13px 40px;
+    background: linear-gradient(55.95deg, #FF3F3A 0%, #F75E05 100%);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-solid:hover {
+    filter: brightness(1.1);
+}
+
+.about-illustration img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Mobile responsive */
+@media (max-width: 992px) {
+    .about-intro-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .about-actions {
+        justify-content: center;
+    }
+}
